@@ -1,0 +1,62 @@
+body {
+    font-family: inter,arial, sans-serif;
+    background: linear-gradient(135deg,#f6f8ff);
+    padding: 50px;
+
+}
+
+.container {
+    background: linear-gradient(black);
+    border-radius: 16px;
+    padding: 20px;
+    max-width: 340px;
+    margin: auto;
+    box-shadow: #f6f8ff;
+    border: 1px;
+    text-align: center;
+
+}
+
+.avatar {
+    width: 50px;
+    height: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: auto;
+    box-shadow: 0px  black;
+}
+
+.avatar img {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+}
+
+#nama {
+      font-size: 22px;
+      margin: 12px 0 6px;
+}
+ 
+.kelas {
+    color: blue;
+    margin: 0 0 12px;
+}
+
+.pill {
+    display: inline-block;
+    background: #f6f8ff;
+    color: aqua;
+    padding: 0 0 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    margin: 5px;
+}
+
+
+.desc {
+    font-size: 14px;
+    color: aquamarine;
+    margin-top: 14px;
+    line-height: 1,5;
+
+}
